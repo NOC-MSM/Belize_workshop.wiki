@@ -1,1 +1,6 @@
-**Welcome to the Belize workshop v2 wiki!**
+# **Welcome to the Belize workshop v2 wiki!**
+
+## Index.
+
+* **[About this workshop](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/About-this-workshop...)**
+* **Part 1. Getting started with Docker.**
