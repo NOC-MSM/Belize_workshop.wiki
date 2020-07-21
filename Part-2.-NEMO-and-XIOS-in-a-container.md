@@ -11,6 +11,7 @@ NEMO has 3 main components:
 * NEMO-OCE, for ocean thermodynamics models.
 * NEMO-ICE, with brine inclusions and subgrid-scale thickness variations.
 * NEMO-TOP, for tracers transport modeling and biogeochemical processes.
+
 If you want to learn more about NEMO, refer to its [official website](https://www.nemo-ocean.eu/#).
 
 ### About XIOS...
@@ -32,11 +33,48 @@ Before starting with NEMO and XIOS, let's setup our project space and download o
 
 The code above will download the Belize_workshop repository into your root folder. From now on, everything we do will take place inside this new **Belize_workshop** folder, so you might want to make a quick access icon to it. 
 
+Now we can proceed and obtain the NEMO and XIOS builds.
+
 **You only have to follow one of the next options. The result is the same in both options and once ready, you can proceed to Part 3.**
 
-* Option A) Download pre-build executables.
+***
+
+* **Option A) Download pre-build executables.**
 1. Open your Docker Desktop/Toolbox console.
 2. Create a compatible Docker environment that matches the environment in which the NEMO and XIOS executables were built (~424Mb download necessary):
-`docker pull debian:jessie
-docker pull jelt/nemocompile:firsttry`
+
+`docker pull debian:jessie`
+
+`docker pull jelt/nemocompile:firsttry`
+
 3. Run the Docker container you just pulled:
+
+`docker run -v $HOME/Belize_workshop:/Belize_workshop -t -i jelt/nemocompile:firsttry /bin/bash`
+
+4. (Optional) You may need to add the user to the docker group:
+
+`$sudo usermod -aG docker $USER`
+
+5. Log out and then back in, repeat step 3 to open the Docker container again.
+
+6. Change your container directory to the following one:
+
+`cd /Belize_workshop/RUN_NEMO/EXP_demo` 
+
+7. Download the executables of NEMO and XIOS inside the EXP_demo folder:
+
+`wget ftp://livftp.noc.ac.uk/noc/gmayapub/data/NEMOworkshop/nemo_executables/nemo.exe`
+
+`wget ftp://livftp.noc.ac.uk/noc/gmayapub/data/NEMOworkshop/nemo_executables/xios_server.exe`
+
+8. **You are ready to run NEMO! You can proceed to Part 3.**
+
+***
+
+* **Option B) Build your own executables.**
+
+*this option is in process as the actual version is not working*
+
+***
+
+## Congratulations! You have succesfully obtained the NEMO and XIOS executables. Now you can continue to the third part of this tutorial!
