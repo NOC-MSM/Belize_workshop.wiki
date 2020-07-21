@@ -61,4 +61,4 @@ Just like before, for this step you will be able to choose between 2 options. Wh
 
 ***
 
-## Congratulations! You have succesfully created a Python environment in a Docker container. Now you can continue to the fourth part of this tutorial!
+## Congratulations! You have succesfully created a Python environment in a Docker container. Now you can continue to the [fourth part of this tutorial](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-4.-Visualizing-NEMO-output)!
