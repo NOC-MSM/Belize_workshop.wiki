@@ -4,4 +4,5 @@
 
 * **[About this workshop](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/About-this-workshop...)**
 * **[Part 1. Getting started with Docker](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-1.-Getting-started-with-Docker)**
-* Part 2.
+* **[Part 2. NEMO and XIOS in a container](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-2.-NEMO-and-XIOS-in-a-container)**
+* Part 3.
