@@ -77,4 +77,4 @@ Now we can proceed and obtain the NEMO and XIOS builds.
 
 ***
 
-## Congratulations! You have succesfully obtained the NEMO and XIOS executables. Now you can continue to the third part of this tutorial!
+## Congratulations! You have succesfully obtained the NEMO and XIOS executables. Now you can continue to the [third part of this tutorial](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-3.-Building-a-Python-environment)!
