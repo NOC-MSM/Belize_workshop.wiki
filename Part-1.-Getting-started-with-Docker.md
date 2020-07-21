@@ -47,4 +47,4 @@ With Docker Toolbox (or Desktop) installed, you can proceed to Part 2.
 
 ***
 
-### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the second part of this tutorial!
+### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the [second part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Section-2.-Setup-and-run-NEMO)!
