@@ -7,3 +7,5 @@
 * **[Part 2. NEMO and XIOS in a container](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-2.-NEMO-and-XIOS-in-a-container)**
 * **[Part 3. Building a Python environment](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-3.-Building-a-Python-environment)**
 * **[Part 4. Visualizing NEMO output](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-4.-Visualizing-NEMO-output)**
+* Part 5.
+* Part 6.
