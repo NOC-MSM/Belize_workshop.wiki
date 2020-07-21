@@ -8,8 +8,43 @@ As [opensource](https://opensource.com/resources/what-docker) defines it, Docker
 
 ### What is a Docker container?
 According to [Docker official website](https://www.docker.com/resources/what-container), *a container is a standard unit of software that packages up code and all its dependencies so the application runs quickly and reliably from one computing environment to another.* 
-For a easier definition, I will quote the [opensource](https://opensource.com/resources/what-docker) definition again: containers allow developers to package up an application with all the parts it need (libraries and other dependencies), and deploy it as a single package.
+For an easier definition, I will quote the [opensource](https://opensource.com/resources/what-docker) definition again: containers allow developers to package up an application with all the parts it need (libraries and other dependencies), and deploy it as a single package.
 ***
 
-## Installing Docker
-### Requirements
+## Installing Docker...
+
+For this workshop, we will be using either: **Docker Desktop** or **Docker Toolbox**. The difference between these versions is that Docker Desktop is more recent and has more specific requirements (Docker documentation suggests to install the Desktop version instead of the Toolbox when possible, but for this workshop the version you get won't matter).
+
+**You only have to install one of the following options, according to your system specifications.**
+
+### Requirements for Docker Desktop:
+#### Windows:
+* Windows 10 64-bit: Pro, Enterprise or Education (build 16299 or later).
+* or Windows 10 64-bit: Home, version 2004 or higher (this version was first released in May, 2020. By July, 2020, this version is still not available for all devices).
+#### Mac:
+* 2010 or newer, with Intel's hardware Memory Management Unit (MMU).
+* OS X 10.10.3 Yosemite or newer (or macOS).
+* At least 4GB of RAM.
+#### Linux:
+* 64-bit installation.
+* Kernel 3.10 or newer. 
+* For specifications about Debian and Ubuntu, please refer to [this website](https://runnable.com/docker/install-docker-on-linux).
+
+If your system meets the requirements, [go to this website](https://runnable.com/docker/getting-started/) and select "Install Docker on Windows/macOS/Linux" according to your OS.
+Follow the installation instructions and continue to Part 2. 
+
+### Requirements for Docker Toolbox:
+#### Windows:
+* 64-bit Windows 7, 8, 8.1 or 10: Home.
+For installation instructions, [refer to this website](https://docs.docker.com/toolbox/toolbox_install_windows/).
+#### Mac:
+* macOS 10.8 "Mountain Lion" or newer.
+For installation instructions, [refer to this website](https://docs.docker.com/toolbox/toolbox_install_mac/).
+#### Linux:
+* Docker Toolbox is [currently unavailable for Linux](https://github.com/docker/toolbox), you must proceed with the Docker Desktop installation instead.
+
+With Docker Toolbox (or Desktop) installed, you can proceed to Part 2.
+
+***
+
+### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the second part of this tutorial!
