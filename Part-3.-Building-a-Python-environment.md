@@ -89,4 +89,4 @@ All the plots you make will be automatically saved inside the **FIGURES** folder
 
 ***
 
-# Congratulations! You have succesfully created a Python environment in a Docker container. Now you can continue to the fourth part of this tutorial!
+## Congratulations! You have succesfully created a Python environment in a Docker container. Now you can continue to the fourth part of this tutorial!
