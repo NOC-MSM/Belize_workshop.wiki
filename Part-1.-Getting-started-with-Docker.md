@@ -17,7 +17,7 @@ For this workshop, we will be using either: **Docker Desktop** or **Docker Toolb
 
 **You only have to install one of the following options, according to your system specifications.**
 
-### Requirements for Docker Desktop:
+### A) Requirements for Docker Desktop:
 #### Windows:
 * Windows 10 64-bit: Pro, Enterprise or Education (build 16299 or later).
 * or Windows 10 64-bit: Home, version 2004 or higher (this version was first released in May, 2020. By July, 2020, this version is still not available for all devices).
@@ -33,7 +33,7 @@ For this workshop, we will be using either: **Docker Desktop** or **Docker Toolb
 If your system meets the requirements, [go to this website](https://runnable.com/docker/getting-started/) and select "Install Docker on Windows/macOS/Linux" according to your OS.
 Follow the installation instructions and continue to Part 2. 
 
-### Requirements for Docker Toolbox:
+### B) Requirements for Docker Toolbox:
 #### Windows:
 * 64-bit Windows 7, 8, 8.1 or 10: Home.
 For installation instructions, [refer to this website](https://docs.docker.com/toolbox/toolbox_install_windows/).
