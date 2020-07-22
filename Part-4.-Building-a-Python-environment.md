@@ -35,7 +35,7 @@ Just like before, for this step you will be able to choose between 2 options. Wh
 
 `cd /Belize_workshop/PYTHON_TOOLS/PYTHON_DIAGNOSTICS`
 
-5. **Now you can run diagnostic scripts! Go to the fourth part of this tutorial to continue.**
+5. **Now you can run diagnostic scripts! Go to the fifth part of this tutorial to continue.**
 
 ***
 
@@ -57,7 +57,7 @@ Just like before, for this step you will be able to choose between 2 options. Wh
 
 `cd /Belize_workshop/PYTHON_TOOLS/PYTHON_DIAGNOSTICS`
 
-6. **Now you can run diagnostic scripts! Go to the fourth part of this tutorial to continue.**
+6. **Now you can run diagnostic scripts! Go to the fifth part of this tutorial to continue.**
 
 ***
 
