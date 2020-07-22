@@ -28,4 +28,4 @@ All the plots you make will be automatically saved inside the **FIGURES** folder
 
 ***
 
-## Congratulations! You have succesfully visualized NEMO outputs. Now you can continue to the fifth part of this tutorial!
+## Congratulations! You have succesfully visualized NEMO outputs. Now you can continue to the sixth part of this tutorial!
