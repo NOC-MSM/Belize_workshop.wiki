@@ -1,6 +1,6 @@
-# **Welcome to the Belize workshop v2 wiki!**
+# **Welcome to the Belize workshop v2 wiki (in construction)!**
 
-## Index.
+## Index
 
 * **[About this workshop](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/About-this-workshop...)**
 * **[Part 1. Getting started with Docker](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-1.-Getting-started-with-Docker)**
@@ -8,5 +8,5 @@
 * **[Part 3. Running NEMO](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-3.-Running-NEMO)**
 * **[Part 4. Building a Python environment](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-4.-Building-a-Python-environment)**
 * **[Part 5. Visualizing NEMO output](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-5.-Visualizing-NEMO-output)**
-* Part 6.
-* Part 7.
+* Part 6. (in construction)
+* Part 7. (in construction)
