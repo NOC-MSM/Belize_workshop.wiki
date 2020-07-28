@@ -1,19 +1,22 @@
 # Introduction
-### About this workshop...
+### About this workshop... 
+	
+# Workshop	
+ Getting started with Docker
 
-***
+ NEMO and XIOS in a container
 
-# Workshop
-1. Getting started with Docker
-2. NEMO and XIOS in a container
-3. Running NEMO
-4. Building a Python environment
-5. Visualizing NEMO output
-6. Tracking Lagrangian particles with PARCELS
+ Running NEMO
 
-***
+ Building a Python environment
 
-# Additional info
-### Where to continue/what to do now?
-### Known problems/fixes
-### Credits
+ Visualizing NEMO output
+
+ Tracking Lagrangian particles with PARCELS	
+
+# Additional info	
+ Where to continue/what to do now?
+
+ Known problems/fixes
+		
+ Credits
