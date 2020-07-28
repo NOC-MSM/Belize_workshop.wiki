@@ -1,1 +1,0 @@
-[About this workshop...](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/About-this-workshop...)
