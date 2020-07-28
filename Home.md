@@ -9,6 +9,6 @@
 * **[Part 4. Building a Python environment](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-4.-Building-a-Python-environment)**
 * **[Part 5. Visualizing NEMO output](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-5.-Visualizing-NEMO-output)**
 * **[Part 6. Tracking Lagrangian particles with PARCELS](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-6.-Tracking-Lagrangian-particles-with-PARCELS)**
-* **Where to continue/what to do now?**
+* **[Where to continue/what to do now?](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Where-to-continue-now%3F)**
 * **Known problems/fixes**
 * **Credits**
