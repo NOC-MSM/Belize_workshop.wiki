@@ -17,6 +17,8 @@
 # Additional info	
  [Where to continue/what to do now?](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Where-to-continue-now%3F)
 
+ [Setting up NEMO](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Setting-up-NEMO)
+
  [Known problems/fixes](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Known-problems-solutions)
 		
  [Credits](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Credits)
