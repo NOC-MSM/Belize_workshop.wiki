@@ -84,10 +84,12 @@ Once you have completed A) or B) in the previous section, you are ready to run P
 
 5. **You have succesfully ran PARCELS!**
 
+6. If you are having problems running the tinyBelize_Parcels.py script, please refer to the known problems section of this repository. Do not proceed with the next step as you will not be able to run it.
+
 ***
 
 ## Visualizing PARCELS output
-If necessary, go to your PARCELS_DEMO folder and open the VisualizeParticles.py script to confirm that you have the correct path and output filename (you can do this with any code editor or with the notepad). Once confirmed, run the code:
+Go to your PARCELS_DEMO folder and open the VisualizeParticles.py script to confirm that you have the correct path and output filename (you can do this with any code editor or with the notepad).Once confirmed, run the code:
 
 `python VisualizeParticles.py`
 
@@ -95,6 +97,7 @@ A trajectory plot should pop up!
 
 This trajectory plot is our final output for this workshop.
 
+If you are having problems running the VisualizeParticles.py script, please refer to the known problems section of this repository.
 
 ***
 
