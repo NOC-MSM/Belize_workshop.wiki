@@ -79,5 +79,9 @@ This conditions interact in the following way:
 
   Exploring the example above, we can notice that the timesteps do not have a real meaning on their own, until they are combined with the Delta t. If we 
   want to change the number of days produced in our output, we must modify our Delta t, however, this task is harder than just changing the number, we 
-  need to take in consideration the CFL condition: the value for Delta t cannot be chosen arbitrarely, but must be obtained from a result of a 
-  mathematical procedure including the values of the current speed and the size of the grid used for the model.
+  need to take in consideration the CFL condition: 
+
+  *The value for Delta t cannot be arbitrarely chosen , but must be obtained from a result of a mathematical procedure including the values of the 
+  speed of the current and the size of the grid used for the model.*
+
+  ...
