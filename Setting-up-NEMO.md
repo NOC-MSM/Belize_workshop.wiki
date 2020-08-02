@@ -47,3 +47,10 @@ Inside the file, in the second section of it, we will find the "parameters of th
 *    ln_cfmeta   =  output additional data to netCDF files required for compliance with the CF metadata standard
 *    ln_clobber  =  clobber (overwrite) an existing file
 *    nn_chunksz  =  chunksize (bytes) for NetCDF file (works only with iom_nf90 routines)
+
+As you can see, there are a lot of options to change. Some may have a small impact in our output, some will change it drastically and some may even "break" our output. For this section, we will only review a couple of this options.
+
+***
+
+## Changing our NEMO configuration. 
+
