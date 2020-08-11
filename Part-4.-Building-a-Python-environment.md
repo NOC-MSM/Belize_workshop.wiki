@@ -55,4 +55,4 @@ Just like before, for this step you will be able to choose between 2 options. Wh
 
 ***
 
-## Congratulations! You have succesfully created a Python environment in a Docker container. Now you can continue to the [fifth part of this tutorial](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-5.-Visualizing-NEMO-output)!
+## Congratulations! You have succesfully created a Python environment in a Docker container. Now you can continue to the [fifth part of this tutorial](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-5.-Visualizing-NEMO-output)!
