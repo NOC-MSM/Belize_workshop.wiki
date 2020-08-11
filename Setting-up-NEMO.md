@@ -79,9 +79,20 @@ This conditions interact in the following way:
 
   Exploring the example above, we can notice that the timesteps do not have a real meaning on their own, until they are combined with the Delta t. If we 
   want to change the number of days produced in our output, we must modify our Delta t, however, this task is harder than just changing the number, we 
-  need to take in consideration the CFL condition: 
+  need to take in consideration the [CFL condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition): 
 
-  *The value for Delta t cannot be arbitrarely chosen , but must be obtained from a result of a mathematical procedure including the values of the 
+  *The value for Delta t cannot be arbitrarely chosen, but must be obtained from a result of a mathematical procedure including the values of the 
   speed of the current and the size of the grid used for the model.*
 
+  In this case, to achieve the CFL condition we must take in consideration these factors:
+  * u = magnitude of the velocity
+  * dx = length interval
+  * dt = time step
+
+  To change any of those factors, we must change the others accordingly as well to ensure our model is valid. For this example, to change the Delta t we 
+  have to change *u* and *dx* too:
+  * *u* is the maximum speed of ocean currents (ex. 2m/s)
+  * *dx* is the size of the grid we are using (ex. 1km)
+
+  We can use the CFL form to find our ideal Delta t value once we have the values for *u* and *dx*.  
   ...
