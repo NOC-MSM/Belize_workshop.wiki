@@ -47,4 +47,4 @@ With Docker Toolbox (or Desktop) installed, you can proceed to Part 2.
 
 ***
 
-### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the [second part of this tutorial](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-2.-NEMO-and-XIOS-in-a-container)!
+### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the [second part of this tutorial](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-2.-NEMO-and-XIOS-in-a-container)!
