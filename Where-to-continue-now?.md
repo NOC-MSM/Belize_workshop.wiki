@@ -10,4 +10,11 @@ If you are interested in learn how to modify your NEMO configuration, you can go
 
 ***
 
-## More options coming soon...
+## Learn more about ocean modelling!
+
+If you are interested in learning more about the process of ocean modelling, you can continue learning by watching this video:
+
+[![Ocean Modelling: An Introduction for Everybody (Dr Stephanie Waterman)
+](https://img.youtube.com/vi/dWCSVVQYV_4/0.jpg)](https://www.youtube.com/watch?v=dWCSVVQYV_4 "Ocean Modelling: An Introduction for Everybody (Dr Stephanie Waterman)")
+
+
