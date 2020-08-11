@@ -95,4 +95,10 @@ This conditions interact in the following way:
   * *dx* is the size of the grid we are using (ex. 1km)
 
   We can use the CFL form to find our ideal Delta t value once we have the values for *u* and *dx*.  
-  ...
+
+***
+
+## Congratulations! Now you can setup your own NEMO configurations.
+
+### Still want to learn more about this? Visit our [what do to now?](https://github.com/jsaulo/Belize_workshop_v2/wiki/Where-to-continue-now%3F) section to find about more content related to this workshop.
+
