@@ -12,9 +12,24 @@ If you are interested in learn how to modify your NEMO configuration, you can go
 
 ## Learn more about ocean modelling!
 
-If you are interested in learning more about the process of ocean modelling, you can continue learning by watching this video:
+If you are interested in learning more about the process of ocean modelling, you can continue learning by watching the video Ocean Modelling: An Introduction for Everybody, by Dr. Stephanie Waterman:
 
 [![Ocean Modelling: An Introduction for Everybody (Dr Stephanie Waterman)
 ](https://img.youtube.com/vi/dWCSVVQYV_4/0.jpg)](https://www.youtube.com/watch?v=dWCSVVQYV_4 "Ocean Modelling: An Introduction for Everybody (Dr Stephanie Waterman)")
 
+***
+
+## Get started with PyNEMO!
+
+PyNEMO is NEMO incorporated in Python. It is still in development, but you can use it for a lot of things!
+
+If you are interested, you can start by checking the [Github repository of this project](https://github.com/NOC-MSM/PyNEMO).
+
+***
+
+## Interested in PARCELS?
+
+PARCELS has a lot of different functions you can explore and try! (it is not limited to NEMO interactions).
+
+Learn more about PARCELS in its [official website](https://oceanparcels.org/). 
 
