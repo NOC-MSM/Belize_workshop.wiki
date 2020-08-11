@@ -4,6 +4,17 @@
 
 ***
 
+**Before starting with PARCELS, we must install Miniconda in a new Docker container!**
+
+## Python environment with Miniconda...
+### What is Miniconda?
+Miniconda is a smaller version of Anaconda, the popular data science toolkit. This smaller version contains conda and Python, the packages they depend on and other useful packages. Miniconda will also gives us access to the **conda install** command, to download additional libraries or packages from the Anaconda repository.
+
+If you want to learn more about Miniconda, visit [this website](https://docs.conda.io/en/latest/miniconda.html). If you want to learn about Anaconda instead, go to its [official website](https://www.anaconda.com/).
+
+### Why do we need Miniconda?
+Miniconda is a necessary environment to run PARCELS according to its official documentation. Running on a different environment may cause problems during the installation or while running the program.
+
 ## What is PARCELS?
 The project "Probably A Really Computationally Efficient Lagrangian Simulator", or PARCELS for short, is a Python-developed code to create customisable particle tracking simulations, from outputs obtained of ocean circulation models. It is developed by OceanParcels, if you want to learn more about this project, visit their [official website](http://oceanparcels.org/index.html).
 
