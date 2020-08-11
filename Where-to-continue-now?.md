@@ -6,7 +6,7 @@
 
 In this workshop we worked with NEMO, however, we used a pre-stablished configuration of it. You may want to explore how to configure it as you want to obtain a deeper understanding of this tool.
 
-If you are interested in learn how to modify your NEMO configuration, you can go to the [setting up NEMO](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Setting-up-NEMO) section of this repository!
+If you are interested in learn how to modify your NEMO configuration, you can go to the [setting up NEMO](https://github.com/jsaulo/Belize_workshop_v2/wiki/Setting-up-NEMO) section of this repository!
 
 ***
 
