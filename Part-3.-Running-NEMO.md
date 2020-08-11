@@ -91,4 +91,4 @@ A successfull run should result in a performance report output.
 
 ***
 
-## Congratulations! You have succesfully ran NEMO and obtained the files we are going to visualize. Now you can continue to the [fourth part of this tutorial](https://github.com/JSAcevedo2000/Belize_workshop_v2/wiki/Part-4.-Building-a-Python-environment)!
+## Congratulations! You have succesfully ran NEMO and obtained the files we are going to visualize. Now you can continue to the [fourth part of this tutorial](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-4.-Building-a-Python-environment)!
