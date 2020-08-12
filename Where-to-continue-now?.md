@@ -33,3 +33,22 @@ PARCELS has a lot of different functions you can explore and try! (it is not lim
 
 Learn more about PARCELS in its [official website](https://oceanparcels.org/). 
 
+***
+
+## Try the NCO toolkit!
+
+NCO is a toolkit to manipulate and analyze data stored in netCDF-accessible formats, giving us a different way to visualize the data available in our NC files generated in NEMO. 
+
+This toolkit makes the metadata visualization an easier task in comparison to other visualization tools, such as IDV.
+
+The installation of NCO in Anaconda can be done with the codeline:
+
+`conda install -c conda-forge nco`
+
+And, once installed, you can use the command:
+
+`ncdump -h [your netCDF file name]`
+
+to visualize all the metadata of your file. 
+
+If you want to learn more about the NCO toolkit, visit its [official website](http://nco.sourceforge.net/).
