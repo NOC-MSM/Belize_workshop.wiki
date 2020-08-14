@@ -62,7 +62,7 @@ Now, follow this instructions:
 
 3. After using the previous code, all the files inside the folder should appear in your screen. You want to make sure that all the essential files named above are on this folder, as well as the NEMO.exe and XIOS_server.exe files.
 
-4. **If all the files are inside the folder, then we can run NEMO now!** 
+4. **If all the files are inside the folder, then we can run NEMO now!**
 5. or if not all the files are inside the folder, try to identify what files are missing and go back to the corresponding part of this tutorial to find out how to obtain them.
 
 ### Run NEMO
@@ -79,7 +79,7 @@ There should be no output for these commands, as we are just changing permission
 
 `mpirun -n 3 ./nemo.exe : -n 1 ./xios_server.exe`
 
-A successfull run should result in a performance report output. 
+A successfull run should result in a performance report output.
 
 *For reference, in my laptop (Intel Core i5-9300H, 8GB RAM) this process took around 40 minutes.*
 
@@ -91,4 +91,4 @@ A successfull run should result in a performance report output.
 
 ***
 
-## Congratulations! You have succesfully ran NEMO and obtained the files we are going to visualize. Now you can continue to the [fourth part of this tutorial](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-4.-Building-a-Python-environment)!
+## Congratulations! You have succesfully ran NEMO and obtained the files we are going to visualize. Now you can continue to the [fourth part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-4.-Building-a-Python-environment)!

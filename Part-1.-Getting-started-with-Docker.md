@@ -7,7 +7,7 @@
 As [opensource](https://opensource.com/resources/what-docker) defines it, Docker is a tool with the objective of make it easier to create, deploy and run applications by using containers. In other words, Docker is similar to a virtual machine, but more efficient thanks to the use of containers.
 
 ### What is a Docker container?
-According to [Docker official website](https://www.docker.com/resources/what-container), *a container is a standard unit of software that packages up code and all its dependencies so the application runs quickly and reliably from one computing environment to another.* 
+According to [Docker official website](https://www.docker.com/resources/what-container), *a container is a standard unit of software that packages up code and all its dependencies so the application runs quickly and reliably from one computing environment to another.*
 For an easier definition, I will quote the [opensource](https://opensource.com/resources/what-docker) definition again: containers allow developers to package up an application with all the parts it need (libraries and other dependencies), and deploy it as a single package.
 ***
 
@@ -27,11 +27,11 @@ For this workshop, we will be using either: **Docker Desktop** or **Docker Toolb
 * At least 4GB of RAM.
 #### Linux:
 * 64-bit installation.
-* Kernel 3.10 or newer. 
+* Kernel 3.10 or newer.
 * For specifications about Debian and Ubuntu, please refer to [this website](https://runnable.com/docker/install-docker-on-linux).
 
 If your system meets the requirements, [go to this website](https://runnable.com/docker/getting-started/) and select "Install Docker on Windows/macOS/Linux" according to your OS.
-Follow the installation instructions and continue to Part 2. 
+Follow the installation instructions and continue to Part 2.
 
 ### B) Requirements for Docker Toolbox:
 #### Windows:
@@ -47,4 +47,4 @@ With Docker Toolbox (or Desktop) installed, you can proceed to Part 2.
 
 ***
 
-### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the [second part of this tutorial](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-2.-NEMO-and-XIOS-in-a-container)!
+### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the [second part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-2.-NEMO-and-XIOS-in-a-container)!

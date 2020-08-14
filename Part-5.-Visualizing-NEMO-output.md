@@ -30,4 +30,4 @@ All the plots you make will be automatically saved inside the **FIGURES** folder
 
 ***
 
-## Congratulations! You have succesfully visualized NEMO outputs. Now you can continue to the [sixth part of this tutorial](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-6.-Tracking-Lagrangian-particles-with-PARCELS)!
+## Congratulations! You have succesfully visualized NEMO outputs. Now you can continue to the [sixth part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-6.-Tracking-Lagrangian-particles-with-PARCELS)!

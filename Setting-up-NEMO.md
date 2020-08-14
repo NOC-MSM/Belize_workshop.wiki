@@ -52,9 +52,9 @@ As you can see, there are a lot of options to change. Some may have a small impa
 
 ***
 
-## Changing our NEMO configuration. 
+## Changing our NEMO configuration.
 
-For this example, we will change our model time steps. 
+For this example, we will change our model time steps.
 
 In the NEMO output we obtained during the tutorial, there are 10 days contained. Now, let's find out why there are 10 days and how we can change that value to other quantity of days.
 
@@ -67,21 +67,21 @@ The timestep of this ocean model is based in the [Courant–Friedrichs–Lewy co
 
 This conditions interact in the following way:
 
-  The first time step is sustracted from the last time step to obtain the total time step (in seconds). The total time step is multiplied by the Delta t 
-  (which must also be in seconds) and divided by the number of seconds in a day (86,400s), this operation will result in the quantity of days that will 
+  The first time step is sustracted from the last time step to obtain the total time step (in seconds). The total time step is multiplied by the Delta t
+  (which must also be in seconds) and divided by the number of seconds in a day (86,400s), this operation will result in the quantity of days that will
   appear in our output. For the configuration used in the tutorial, we had:
 
   (first time step (1s) - last time step (14,400s)) * Delta t (60s) / seconds in a day (86,400) = total days of output (9.999 = 10)
 
   or
-  
+
   (14399 * 60) / 86400 = 9.9993 = 10 days.
 
-  Exploring the example above, we can notice that the timesteps do not have a real meaning on their own, until they are combined with the Delta t. If we 
-  want to change the number of days produced in our output, we must modify our Delta t, however, this task is harder than just changing the number, we 
-  need to take in consideration the [CFL condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition): 
+  Exploring the example above, we can notice that the timesteps do not have a real meaning on their own, until they are combined with the Delta t. If we
+  want to change the number of days produced in our output, we must modify our Delta t, however, this task is harder than just changing the number, we
+  need to take in consideration the [CFL condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition):
 
-  *The value for Delta t cannot be arbitrarely chosen, but must be obtained from a result of a mathematical procedure including the values of the 
+  *The value for Delta t cannot be arbitrarely chosen, but must be obtained from a result of a mathematical procedure including the values of the
   speed of the current and the size of the grid used for the model.*
 
   In this case, to achieve the CFL condition we must take in consideration these factors:
@@ -89,7 +89,7 @@ This conditions interact in the following way:
   * dx = length interval
   * dt = time step
 
-  To change any of those factors, we must change the others accordingly as well to ensure our model is valid. For this example, to change the Delta t we 
+  To change any of those factors, we must change the others accordingly as well to ensure our model is valid. For this example, to change the Delta t we
   have to change *u* and *dx* too:
   * *u* is the maximum speed of ocean currents (ex. 2m/s)
   * *dx* is the size of the grid we are using (ex. 1km)
@@ -100,5 +100,4 @@ This conditions interact in the following way:
 
 ## Congratulations! Now you can setup your own NEMO configurations.
 
-### Still want to learn more about this? Visit our ["what do to now?"](https://github.com/jsaulo/Belize_workshop_v2/wiki/Where-to-continue-now%3F) section to find about more content related to this workshop.
-
+### Still want to learn more about this? Visit our ["what do to now?"](https://github.com/NOC-MSM/Belize_workshop/wiki/Where-to-continue-now%3F) section to find about more content related to this workshop.

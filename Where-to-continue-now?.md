@@ -6,7 +6,7 @@
 
 In this workshop we worked with NEMO, however, we used a pre-stablished configuration of it. You may want to explore how to configure it as you want to obtain a deeper understanding of this tool.
 
-If you are interested in learn how to modify your NEMO configuration, you can go to the [setting up NEMO](https://github.com/jsaulo/Belize_workshop_v2/wiki/Setting-up-NEMO) section of this repository!
+If you are interested in learn how to modify your NEMO configuration, you can go to the [setting up NEMO](https://github.com/NOC-MSM/Belize_workshop/wiki/Setting-up-NEMO) section of this repository!
 
 ***
 
@@ -31,13 +31,13 @@ If you are interested, you can start by checking the [Github repository of this 
 
 PARCELS has a lot of different functions you can explore and try! (it is not limited to NEMO interactions).
 
-Learn more about PARCELS in its [official website](https://oceanparcels.org/). 
+Learn more about PARCELS in its [official website](https://oceanparcels.org/).
 
 ***
 
 ## Try the NCO toolkit!
 
-NCO is a toolkit to manipulate and analyze data stored in netCDF-accessible formats, giving us a different way to visualize the data available in our NC files generated in NEMO. 
+NCO is a toolkit to manipulate and analyze data stored in netCDF-accessible formats, giving us a different way to visualize the data available in our NC files generated in NEMO.
 
 This toolkit makes the metadata visualization an easier task in comparison to other visualization tools, such as IDV.
 
@@ -49,6 +49,6 @@ And, once installed, you can use the command:
 
 `ncdump -h [your netCDF file name]`
 
-to visualize all the metadata of your file. 
+to visualize all the metadata of your file.
 
 If you want to learn more about the NCO toolkit, visit its [official website](http://nco.sourceforge.net/).

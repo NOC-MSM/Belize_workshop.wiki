@@ -6,7 +6,7 @@
 ## What are NEMO and XIOS?
 
 ### About NEMO...
-As explained in the introduction to this tutorial, the Nucleus for European Modelling of the Ocean (NEMO) is a modelling framework for research activities and forecasting services in ocean and climate sciences, developed by a European consortium. 
+As explained in the introduction to this tutorial, the Nucleus for European Modelling of the Ocean (NEMO) is a modelling framework for research activities and forecasting services in ocean and climate sciences, developed by a European consortium.
 NEMO has 3 main components:
 * NEMO-OCE, for ocean thermodynamics models.
 * NEMO-ICE, with brine inclusions and subgrid-scale thickness variations.
@@ -15,8 +15,8 @@ NEMO has 3 main components:
 If you want to learn more about NEMO, refer to its [official website](https://www.nemo-ocean.eu/#).
 
 ### About XIOS...
-XIOS, standing for XML-IO-Server, is a library dedicated to I/O management in climate codes. 
-The objective of XIOS is to simplify the I/O management in codes by reducing the number of subroutines in them. It is extensively used in the NEMO ocean framework. 
+XIOS, standing for XML-IO-Server, is a library dedicated to I/O management in climate codes.
+The objective of XIOS is to simplify the I/O management in codes by reducing the number of subroutines in them. It is extensively used in the NEMO ocean framework.
 
 *Information retrieved from [XIOS - ESIWACE](https://www.esiwace.eu/services/support/sup_XIOS)*
 
@@ -31,7 +31,7 @@ Before starting with NEMO and XIOS, let's setup our project space and download o
 
 `git clone https://github.com/NOC-MSM/Belize_workshop.git`
 
-The code above will download the Belize_workshop repository into your root folder. From now on, everything we do will take place inside this new **Belize_workshop** folder, so you might want to make a quick access icon to it. 
+The code above will download the Belize_workshop repository into your root folder. From now on, everything we do will take place inside this new **Belize_workshop** folder, so you might want to make a quick access icon to it.
 
 Now we can proceed and obtain the NEMO and XIOS builds.
 
@@ -59,7 +59,7 @@ Now we can proceed and obtain the NEMO and XIOS builds.
 
 6. Change your container directory to the following one:
 
-`cd /Belize_workshop/RUN_NEMO/EXP_demo` 
+`cd /Belize_workshop/RUN_NEMO/EXP_demo`
 
 7. Download the executables of NEMO and XIOS inside the EXP_demo folder:
 
@@ -77,4 +77,4 @@ Now we can proceed and obtain the NEMO and XIOS builds.
 
 ***
 
-## Congratulations! You have succesfully obtained the NEMO and XIOS executables. Now you can continue to the [third part of this tutorial](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-3.-Running-NEMO)!
+## Congratulations! You have succesfully obtained the NEMO and XIOS executables. Now you can continue to the [third part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-3.-Running-NEMO)!
