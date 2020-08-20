@@ -6,7 +6,7 @@
 
 ### Running diagnostic scripts
 
-The syntax for a diagnostic script is like this:
+The syntax to run this diagnostic script is:
 
 `python [script_name.py] [config_name]`
 
@@ -24,7 +24,7 @@ This prompt will contain instructions on how to use it, but the commands you are
 * `a`, to add data.
 * `pcolor`, to plot the data you added.
 
-Use those commands in that order to plot your first figure (you only have to type an 'a', run it and the type 'pcolor' and run it again).
+Use those commands in that order to plot your first figure (you only have to type an 'a', run it and then type 'pcolor' and run it again).
 
 All the plots you make will be automatically saved inside the **FIGURES** folder in your **Belize_workshop/PYTHON_TOOLS/PYTHON_DIAGNOSTICS** directory (the full directory should look like this: Belize_workshop/PYTHON_TOOLS/PYTHON_DIAGNOSTICS/FIGURES).
 
