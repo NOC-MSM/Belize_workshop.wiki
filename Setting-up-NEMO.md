@@ -10,9 +10,9 @@ To start to configure our own NEMO, let's go to the EXP_demo folder, the path to
 
 `C:\Users\(YourName)\Belize_workshop\RUN_NEMO\EXP_demo`
 
-Once already the EXP_demo folder, let's find the file called **namelist**. We will find two files with this name:
+Once inside the EXP_demo folder, let's find the file called **namelist**. We will find two files with this name:
 
-* namelist_cfg: (cfg = configuration), this is the file that NEMO used on during the tutorial. We will be editing this file to change the output of NEMO.
+* namelist_cfg: (cfg = configuration), this is the file that NEMO used during the tutorial. We will be editing this file to change the output of NEMO.
 
 * namelist_ref: (ref = reference), this is the default configuration of NEMO. You may want to keep it like this so if you accidentally mess up with the configuration file, you can always start again.
 
@@ -20,7 +20,7 @@ Once already the EXP_demo folder, let's find the file called **namelist**. We wi
 
 ## Exploring the NEMO configuration.
 
-Already inside the EXP_demo folder let's proceed to open the **namelist_cfg** file with our notepad or any text editor.
+Once inside the EXP_demo folder let's proceed to open the **namelist_cfg** file with our notepad or any text editor.
 
 Inside the file, in the second section of it, we will find the "parameters of the run":
 
@@ -54,7 +54,7 @@ As you can see, there are a lot of options to change. Some may have a small impa
 
 ## Changing our NEMO configuration.
 
-For this example, we will change our model time steps.
+For this example, we will change our model time step.
 
 In the NEMO output we obtained during the tutorial, there are 10 days contained. Now, let's find out why there are 10 days and how we can change that value to other quantity of days.
 
@@ -71,7 +71,7 @@ This conditions interact in the following way:
   (which must also be in seconds) and divided by the number of seconds in a day (86,400s), this operation will result in the quantity of days that will
   appear in our output. For the configuration used in the tutorial, we had:
 
-  (first time step (1s) - last time step (14,400s)) * Delta t (60s) / seconds in a day (86,400) = total days of output (9.999 = 10)
+  (first time step (1) - last time step (14,400)) * Delta t (60s) / seconds in a day (86,400) = total days of output (9.999 = 10)
 
   or
 
