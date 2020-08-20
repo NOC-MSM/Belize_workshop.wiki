@@ -37,9 +37,7 @@ Learn more about PARCELS in its [official website](https://oceanparcels.org/).
 
 ## Try the NCO toolkit!
 
-NCO is a toolkit to manipulate stored netCDF files. One of it's basic functions is to show the metadata of the files, which allows you to know which variables are stored, it's units, dimensions, size, etc. 
-
-With this you can explore the NEMO input and output files!
+NCO is a toolkit to manipulate stored netCDF files. One of its basic functions is to show the metadata of the files, which allows you to know which variables are stored, its units, dimensions, size, etc. With it you can explore the NEMO input and output files!
 
 The installation of NCO in Anaconda can be done with the codeline:
 
@@ -51,6 +49,6 @@ And, once installed, you can use the command:
 
 to visualize all the metadata of your file.
 
-(If you forget the -h (headers) the full raw data of the file will pour into your terminal, to stop it just press Ctrl + c). 
+(If you forget the -h (headers) the full raw data of the file will pour into your terminal, to stop it just press ctrl + c). 
 
 If you want to learn more about the NCO toolkit, visit its [official website](http://nco.sourceforge.net/).
