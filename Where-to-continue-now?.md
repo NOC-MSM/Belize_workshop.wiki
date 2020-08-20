@@ -21,7 +21,7 @@ If you are interested in learning more about the process of ocean modelling, you
 
 ## Get started with PyNEMO!
 
-PyNEMO is NEMO incorporated in Python. It is still in development, but you can use it for a lot of things!
+PyNEMO are a set of python tools to generate the necessary input files for NEMO. It is still in development, but you can use it for loads of things already!
 
 If you are interested, you can start by checking the [Github repository of this project](https://github.com/NOC-MSM/PyNEMO).
 
