@@ -15,7 +15,7 @@
  [6. Tracking Lagrangian particles with PARCELS](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-6.-Tracking-Lagrangian-particles-with-PARCELS)
 
 # Additional info
- [Where to continue/what to do now?](https://github.com/NOC-MSM/Belize_workshop/wiki/Where-to-continue-now%3F)
+ [Where to continue/what to do now?](https://github.com/NOC-MSM/Belize_workshop/wiki/Where-to-continue-now)
 
  [Setting up NEMO](https://github.com/NOC-MSM/Belize_workshop/wiki/Setting-up-NEMO)
 
