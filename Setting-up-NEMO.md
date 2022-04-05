@@ -100,4 +100,4 @@ This conditions interact in the following way:
 
 ## Congratulations! Now you can setup your own NEMO configurations.
 
-### Still want to learn more about this? Visit our ["what do to now?"](https://github.com/NOC-MSM/Belize_workshop/wiki/Where-to-continue-now%3F) section to find about more content related to this workshop.
+### Still want to learn more about this? Visit our ["what do to now?"](https://github.com/NOC-MSM/Belize_workshop/wiki/Where-to-continue-now) section to find about more content related to this workshop.
