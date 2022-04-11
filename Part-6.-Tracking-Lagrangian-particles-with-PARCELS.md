@@ -16,7 +16,7 @@ If you want to learn more about Miniconda, visit [this website](https://docs.con
 Miniconda is a necessary environment to run PARCELS according to its official documentation. Running on a different environment may cause problems during the installation or while running the program.
 
 ## What is PARCELS?
-The project "Probably A Really Computationally Efficient Lagrangian Simulator", or PARCELS for short, is a Python-developed code to create customisable particle tracking simulations, from outputs obtained of ocean circulation models. It is developed by OceanParcels, if you want to learn more about this project, visit their [official website](http://oceanparcels.org/index.html).
+The project "Probably A Really Computationally Efficient Lagrangian Simulator", or PARCELS for short, is a Python-developed code to create customisable particle tracking simulations, from outputs obtained from ocean circulation models. It is developed by OceanParcels, if you want to learn more about this project, visit their [official website](http://oceanparcels.org/index.html).
 
 ***
 
