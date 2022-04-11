@@ -93,7 +93,7 @@ In this case:
   * *u* is the maximum speed of ocean currents (ex. 2m/s)
   * *dx* is the size of the grid we are using (ex. 1km)
 
-  We can use the CFL formula to find our ideal Delta t value once we have the values for *u* and *dx*.  
+  We can use the CFL formulation to find our ideal Delta t value once we have the values for *u* and *dx*.  
 
 ***
 
