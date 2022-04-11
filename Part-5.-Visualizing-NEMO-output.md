@@ -29,10 +29,10 @@ Use those commands in that order to plot your first figure (you only have to typ
 All the plots you make will be automatically saved inside the **FIGURES** folder in your **Belize_workshop/PYTHON_TOOLS/PYTHON_DIAGNOSTICS** directory (the full directory should look like this: Belize_workshop/PYTHON_TOOLS/PYTHON_DIAGNOSTICS/FIGURES).
 
 ***
-The output of NEMO is on netCDF format. The python diagnostic script reads it in and plot some variables. You can use a variety of software to explore and visualize your output netCDF files e.g. 
+The output of NEMO is on netCDF format. The python diagnostic script reads it in and plot some variables. You can use a variety of software to explore and visualize your output netCDF files e.g.
 
-Panoply https://www.giss.nasa.gov/tools/panoply/
-Integrated Data Viewer (IDV) https://www.unidata.ucar.edu/software/idv/
+* Panoply https://www.giss.nasa.gov/tools/panoply/
+* Integrated Data Viewer (IDV) https://www.unidata.ucar.edu/software/idv/
 
 
 
