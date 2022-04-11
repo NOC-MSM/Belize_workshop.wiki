@@ -25,7 +25,7 @@ The objective of XIOS is to simplify the I/O management in codes by reducing the
 ## Installing NEMO and XIOS...
 For this workshop we will be using both, NEMO and XIOS. Just as in Part 1, you will have two options to obtain the necessary files: you can either, download a pre-build of the NEMO and XIOS files, or build your own executables (whichever option you decide, the result will be the same).
 
-Before starting with NEMO and XIOS, let's setup our project space and download other files we will need later. To do this, let's open a **bash** console and type this:
+Before starting with NEMO and XIOS, let's setup our project space and download other files we will need later. To do this, let's open a **bash** terminal (there are many but one that comes installed by default on Windows is PowerShell)  and type this:
 
 `cd $HOME`
 
