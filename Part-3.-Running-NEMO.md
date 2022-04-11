@@ -13,6 +13,10 @@ To run NEMO, we need the following essential files:
 * **initcd_vosaline.nc** - 3D initial condtions for salinity
 * **initcd_votemper.nc** - 3D initial conditions for temperature
 * **domain_cfg.nc** - file describing the configuration domain / grid
+* various **XML files** -contain various variable definitions used by the model
+* **namelist_ref** -reference file with all the options available to run the model 
+* **namelist_cfg** -user selected options for the model run
+* various **XML files** -contain various variable definitions used by the model
 
 ### How do we get these files?
 Just follow this instructions:
