@@ -29,7 +29,7 @@ If you are interested, you can start by checking the [Github repository of this 
 
 ## Interested in PARCELS?
 
-PARCELS has a lot of different functions you can explore and try! (it is not limited to NEMO interactions).
+PARCELS has a lot of different functions you can explore and try! (it works with a variety of velocity fields not just NEMO).
 
 Learn more about PARCELS in its [official website](https://oceanparcels.org/).
 
