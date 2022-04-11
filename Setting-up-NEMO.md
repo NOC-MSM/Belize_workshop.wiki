@@ -60,7 +60,7 @@ For this example, we will change our model run length.
 
 The NEMO output we obtained during the tutorial contained 10 days. Now, let's find out why there are 10 days and how we can change that value to other quantity of days.
 
-The timestep (Delta t or __rn_rdt) of this ocean model is 60 seconds, this is based in the [Courant–Friedrichs–Lewy condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition) (CFL), which is a necessary condition for convergence while solving certain partial differential equations numerically. 
+The timestep (__rn_rdt__ or __Delta t__) of this ocean model is 60 seconds, this is based in the [Courant–Friedrichs–Lewy condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition) (CFL), which is a necessary condition for convergence while solving certain partial differential equations numerically. 
 
 To modify the configuration to run for a longer period, we have to take the timestep in consideration because this is the basic time unit of our model. We define the length of our model run in timesteps by defining the:
 * First time step
