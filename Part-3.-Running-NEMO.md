@@ -16,7 +16,6 @@ To run NEMO, we need the following essential files:
 * various **XML files** -contain various variable definitions used by the model
 * **namelist_ref** -reference file with all the options available to run the model 
 * **namelist_cfg** -user selected options for the model run
-* various **XML files** -contain various variable definitions used by the model
 
 ### How do we get these files?
 Just follow this instructions:
