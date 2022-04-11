@@ -88,6 +88,7 @@ Since our first time step is 1, we set our last time step to 7201.
   To achieve the CFL condition we must take in consideration these factors:
   * u = magnitude of the velocity
   * dx = length interval
+
 In this case:
   * *u* is the maximum speed of ocean currents (ex. 2m/s)
   * *dx* is the size of the grid we are using (ex. 1km)
