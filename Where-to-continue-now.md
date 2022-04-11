@@ -6,7 +6,7 @@
 
 In this workshop we worked with NEMO, however, we used a pre-stablished configuration of it. You may want to explore how to configure it as you want to obtain a deeper understanding of this tool.
 
-If you are interested in learn how to modify your NEMO configuration, you can go to the [setting up NEMO](https://github.com/NOC-MSM/Belize_workshop/wiki/Setting-up-NEMO) section of this repository!
+If you are interested in learning how to modify your NEMO configuration, you can go to the [setting up NEMO](https://github.com/NOC-MSM/Belize_workshop/wiki/Setting-up-NEMO) section of this repository!
 
 ***
 
@@ -21,7 +21,7 @@ If you are interested in learning more about the process of ocean modelling, you
 
 ## Get started with PyNEMO!
 
-PyNEMO are a set of python tools to generate the necessary input files for NEMO. It is still in development, but you can use it for loads of things already!
+PyNEMO is a set of python tools to generate the necessary input files for NEMO. It is still in development, but you can use it for loads of things already!
 
 If you are interested, you can start by checking the [Github repository of this project](https://github.com/NOC-MSM/PyNEMO).
 
