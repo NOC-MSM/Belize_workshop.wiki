@@ -1,4 +1,4 @@
-### Welcome to the setting up NEMO section! Here you will learn to modify the configuration of NEMO to obtain different outputs.
+### Welcome to the setting up NEMO section! Here you will learn to modify the configuration of NEMO to obtain outputs of different length.
 
 ***
 
