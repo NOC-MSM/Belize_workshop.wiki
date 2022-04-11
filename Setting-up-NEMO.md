@@ -16,6 +16,8 @@ Once inside the EXP_demo folder, let's find the file called **namelist**. We wil
 
 * namelist_ref: (ref = reference), this is the default configuration of NEMO. You may want to keep it like this so if you accidentally mess up with the configuration file, you can always start again.
 
+Both namelist files are required and used at all times, everything not defined in the namelist_cfg is taken from the namelist_ref
+
 ***
 
 ## Exploring the NEMO configuration.
@@ -54,22 +56,17 @@ As you can see, there are a lot of options to change. Some may have a small impa
 
 ## Changing our NEMO configuration.
 
-For this example, we will change our model time step.
+For this example, we will change our model run length.
 
-In the NEMO output we obtained during the tutorial, there are 10 days contained. Now, let's find out why there are 10 days and how we can change that value to other quantity of days.
+The NEMO output we obtained during the tutorial contained 10 days. Now, let's find out why there are 10 days and how we can change that value to other quantity of days.
 
-The timestep of this ocean model is based in the [Courant–Friedrichs–Lewy condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition) (CFL), which is a necessary condition for convergence while solving certain partial differential equations numerically. To modify the configuration while keeping this condition, we have to take in consideration:
+The timestep (Delta t or __rn_rdt) of this ocean model is 60 seconds, this is based in the [Courant–Friedrichs–Lewy condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition) (CFL), which is a necessary condition for convergence while solving certain partial differential equations numerically. 
+
+To modify the configuration to run for a longer period, we have to take the timestep in consideration because this is the basic time unit of our model. We define the length of our model run in timesteps by defining the:
 * First time step
 * Last time step
-* Delta t (time step for the dynamics)
-* Size of the grid
-* Speed of the currents
 
-This conditions interact in the following way:
-
-  The first time step is sustracted from the last time step to obtain the total time step (in seconds). The total time step is multiplied by the Delta t
-  (which must also be in seconds) and divided by the number of seconds in a day (86,400s), this operation will result in the quantity of days that will
-  appear in our output. For the configuration used in the tutorial, we had:
+Subtracting the first time step from the last time step we obtain the total number of timesteps the model will run for. To determine how long that is in time units we multiply by our timestep (Delta t) which is 60 seconds. This is the total time in seconds we will be modelling. If we divide this by the number of seconds in a day (86,400s), this operation will result in the quantity of days that will appear in our output. For the configuration used in the tutorial, we had:
 
   (first time step (1) - last time step (14,400)) * Delta t (60s) / seconds in a day (86,400) = total days of output (9.999 = 10)
 
@@ -77,27 +74,28 @@ This conditions interact in the following way:
 
   (14399 * 60) / 86400 = 9.9993 = 10 days.
 
-  Exploring the example above, we can notice that the timesteps do not have a real meaning on their own, until they are combined with the Delta t. If we
-  want to change the number of days produced in our output, we must modify our Delta t, however, this task is harder than just changing the number, we
-  need to take in consideration the [CFL condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition):
+  Exploring the example above, we can notice that the number of timesteps we run the model for do not have a real meaning on their own, until it is combined with the Delta t. If we want to change the number of days produced in our output we can back calculate the number of time steps we need to run for, and this is what we can easily change in the configuration. 
 
-  *The value for Delta t cannot be arbitrarely chosen, but must be obtained from a result of a mathematical procedure including the values of the
-  speed of the current and the size of the grid used for the model.*
+For example if we want to run for 5 days = 432000 seconds / (delta t= 60 seconds) = 7200 time steps.
 
-  In this case, to achieve the CFL condition we must take in consideration these factors:
+Since our first time step is 1, we set our last time step to 7201.   
+
+
+ It is possible to modify the Delta t, it should be optimized to minimized run time, however, this task is harder than just changing the number since we need to take in consideration the [CFL condition](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition):
+
+  *The value for Delta t cannot be arbitrarely chosen, but must be obtained from a result of a mathematical procedure including the values of the speed of the current and the size of the grid used for the model.*
+
+  To achieve the CFL condition we must take in consideration these factors:
   * u = magnitude of the velocity
   * dx = length interval
-  * dt = time step
-
-  To change any of those factors, we must change the others accordingly as well to ensure our model is valid. For this example, to change the Delta t we
-  have to change *u* and *dx* too:
+In this case:
   * *u* is the maximum speed of ocean currents (ex. 2m/s)
   * *dx* is the size of the grid we are using (ex. 1km)
 
-  We can use the CFL form to find our ideal Delta t value once we have the values for *u* and *dx*.  
+  We can use the CFL formula to find our ideal Delta t value once we have the values for *u* and *dx*.  
 
 ***
 
 ## Congratulations! Now you can setup your own NEMO configurations.
 
-### Still want to learn more about this? Visit our ["what do to now?"](https://github.com/NOC-MSM/Belize_workshop/wiki/Where-to-continue-now) section to find about more content related to this workshop.
+### Still want to learn more about this? Visit our ["what to do now?"](https://github.com/NOC-MSM/Belize_workshop/wiki/Where-to-continue-now) section to find about more content related to this workshop.
