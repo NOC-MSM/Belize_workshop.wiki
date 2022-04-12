@@ -1,3 +1,5 @@
+# Setting up NEMO
+
 ### Welcome to the setting up NEMO section! Here you will learn to modify the configuration of NEMO to obtain outputs of different length.
 
 ***
@@ -66,15 +68,19 @@ To modify the configuration to run for a longer period, we have to take the time
 * First time step
 * Last time step
 
-Subtracting the first time step from the last time step we obtain the total number of timesteps the model will run for. To determine how long that is in time units we multiply by our timestep (Delta t) which is 60 seconds. This is the total time in seconds we will be modelling. If we divide this by the number of seconds in a day (86,400s), this operation will result in the quantity of days that will appear in our output. For the configuration used in the tutorial, we had:
+Subtracting the first time step from the last time step we obtain the total number of timesteps the model will run for.
+To determine how long that is in time units we multiply by our timestep (Delta t) which is 60 seconds.
+This is the total time in seconds we will be modelling. If we divide this by the number of seconds in a day (86,400s), this operation will result in the quantity of days that will appear in our output.
+For the configuration used in the tutorial, we had:
 
   (first time step (1) - last time step (14,400)) * Delta t (60s) / seconds in a day (86,400) = total days of output (9.999 = 10)
 
-  or
+or
 
   (14399 * 60) / 86400 = 9.9993 = 10 days.
 
-  Exploring the example above, we can notice that the number of timesteps we run the model for do not have a real meaning on their own, until it is combined with the Delta t. If we want to change the number of days produced in our output we can back calculate the number of time steps we need to run for, and this is what we can easily change in the configuration. 
+Exploring the example above, we can notice that the number of timesteps we run the model for do not have a real meaning on their own, until it is combined with the Delta t.
+If we want to change the number of days produced in our output we can back calculate the number of time steps we need to run for, and this is what we can easily change in the configuration. 
 
 For example if we want to run for 5 days = 432000 seconds / (delta t= 60 seconds) = 7200 time steps.
 

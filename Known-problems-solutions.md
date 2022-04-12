@@ -1,4 +1,4 @@
-## Known problems
+## Known problems and solution
 
 * **wget or mpirun commands not working**
 
@@ -22,7 +22,7 @@ You may experience this problem when running the code line:
 
 `mpirun -n 3 ./nemo.exe : -n 1 ./xios_server.exe`
 
-The cause of this problem is the lack of essential files in the EXP_DEMO folder. You must double check that you have ALL the essential files listed in the **third part** of this tutorial inside your EXP_DEMO folder. Beware that you may have a second EXP_DEMO folder inside your parent EXP_DEMO folder, if this is the case you need to transfer all the files to the parent folder and run the code again. 
+The cause of this problem is the lack of essential files in the EXP_DEMO folder. You must double check that you have ALL the essential files listed in the **third part** of this tutorial inside your EXP_DEMO folder. Beware that you may have a second EXP_DEMO folder inside your parent EXP_DEMO folder, if this is the case you need to transfer all the files to the parent folder and run the code again.
 
 Remember that this code takes some time to run and its output in the console should look like a performance report.
 
@@ -53,7 +53,7 @@ If you followed the previous point, you will have to open this script as well an
 
 `plotTrajectoriesFile('YourFileName.nc');`
 
-You have to change YourFileName for whichever name you gave it in the previous point (by default it would be *TestResult.nc*. 
+You have to change YourFileName for whichever name you gave it in the previous point (by default it would be *TestResult.nc*.
 
 ***
 
@@ -91,4 +91,4 @@ You may experience a "Not enough space in disk" error, so I suggest you to follo
 
 ***
 
-* **Found a error/fix? Send us a message and we will help you or add it to this section!** 
+* **Found a error/fix? Send us a message and we will help you or add it to this section!**

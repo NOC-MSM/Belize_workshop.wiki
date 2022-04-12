@@ -1,3 +1,5 @@
+# Part 4. Building a Python environment
+
 ### With the NEMO and XIOS files obtained, it's time to create a Python environment!
 
 ### This step is important as the NEMO outputs are netCDF files. This means that the outputs we will obtain can be visualized using specific tools like **ncview** or **IDV**, or data analysis tools such as **R**, **MATLAB** or **Python**.
@@ -55,4 +57,4 @@ Just like before, for this step you will be able to choose between 2 options. Wh
 
 ***
 
-## Congratulations! You have succesfully created a Python environment in a Docker container. Now you can continue to the [fifth part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-5.-Visualizing-NEMO-output)!
+## Congratulations! You have successfully created a Python environment in a Docker container. Now you can continue to the [fifth part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-5.-Visualizing-NEMO-output)!

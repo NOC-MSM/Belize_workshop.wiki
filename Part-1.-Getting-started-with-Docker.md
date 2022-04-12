@@ -1,4 +1,6 @@
-### Before starting the NEMO modelling process, we will have to install **Docker** so we can work in a **container**. 
+# Part-1. Getting started with Docker
+
+### Before starting the NEMO modelling process, we will have to install **Docker** so we can work in a **container**.
 ### If you have never worked with Docker before, fear not! On this section we will explain you what is Docker and why we are working with it. Without further ado, let's get started!
 
 ***
@@ -47,4 +49,4 @@ With Docker Toolbox (or Desktop) installed, you can proceed to Part 2.
 
 ***
 
-### Congratulations! You have succesfully installed Docker in your device. Now you can continue to the [second part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-2.-NEMO-and-XIOS-in-a-container)!
+### Congratulations! You have successfully installed Docker in your device. Now you can continue to the [second part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-2.-NEMO-and-XIOS-in-a-container)!

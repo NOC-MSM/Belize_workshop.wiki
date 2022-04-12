@@ -1,4 +1,6 @@
-### Finally, let's track Lagrangian particles with the help of PARCELS! 
+# Part 6. Tracking Lagrangian particles with PARCELS
+
+### Finally, let's track Lagrangian particles with the help of PARCELS!
 
 ### Never heard of PARCELS? Don't worry! In this section we will explain what PARCELS is and how to use it to track and visualize particles.
 
@@ -38,7 +40,7 @@ https://docs.conda.io/en/latest/miniconda.html
 
 * First, press Enter to proceed with the installation.
 * You will have to accept the terms of Miniconda. Keep pressing Enter until a prompt pops up and type "yes" in it.
-* A second prompt will appear. On this one, type "no" or just press Enter. 
+* A second prompt will appear. On this one, type "no" or just press Enter.
 * When a message of installation confirmed appears, go to the step 4.
 
 4. Activate conda:
@@ -49,7 +51,7 @@ https://docs.conda.io/en/latest/miniconda.html
 
 `conda create -n py3_parcels -c conda-forge python=3.7 parcels jupyter cartopy ffmpeg`
 
-* A prompt will appear specifying all the necessary files for the installation. Type *yes* and the installation will start.
+* A prompt will appear specifying all the necessar files for the installation. Type *yes* and the installation will start.
 
 6. **You have succesfully installed PARCELS!**
 
@@ -83,7 +85,7 @@ Once you have completed A) or B) in the previous section, you are ready to run P
 
 `conda install pytest`
 
-* A prompt will appear, press yes and the download will start. 
+* A prompt will appear, press yes and the download will start.
 
 3. Go to your PARCELS_DEMO folder:
 
@@ -114,4 +116,4 @@ If you are having problems running the VisualizeParticles.py script, please refe
 
 ## Congratulations!
 
-## You have succesfully ran PARCELS, and completed this workshop.
+## You have successfully run PARCELS, and completed this workshop.

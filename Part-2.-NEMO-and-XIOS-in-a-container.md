@@ -1,3 +1,5 @@
+# Part-2. NEMO and XIOS in a container
+
 ### With Docker ready to go, it's time to start with the NEMO and XIOS server installation.
 ### Don't worry if you have never worked or heard of NEMO or XIOS before, in this tutorial we will explain you all you need to know to start working with them! Let's start!
 
@@ -77,4 +79,4 @@ Now we can proceed and obtain the NEMO and XIOS builds.
 
 ***
 
-## Congratulations! You have succesfully obtained the NEMO and XIOS executables. Now you can continue to the [third part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-3.-Running-NEMO)!
+## Congratulations! You have successfully obtained the NEMO and XIOS executables. Now you can continue to the [third part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-3.-Running-NEMO)!

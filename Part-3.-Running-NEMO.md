@@ -1,3 +1,5 @@
+# Part 3. Running NEMO
+
 ### With NEMO and XIOS executables downloaded, we are ready to run them!
 ### Before we start this process, we will need to download some essential files. Let's start!
 
@@ -82,7 +84,7 @@ There should be no output for these commands, as we are just changing permission
 
 `mpirun -n 3 ./nemo.exe : -n 1 ./xios_server.exe`
 
-A successfull run should result in a performance report output.
+A successful run should result in a performance report output.
 
 *For reference, in my laptop (Intel Core i5-9300H, 8GB RAM) this process took around 40 minutes.*
 
@@ -94,4 +96,4 @@ A successfull run should result in a performance report output.
 
 ***
 
-## Congratulations! You have succesfully ran NEMO and obtained the files we are going to visualize. Now you can continue to the [fourth part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-4.-Building-a-Python-environment)!
+## Congratulations! You have successfully run NEMO and obtained the files we are going to visualize. Now you can continue to the [fourth part of this tutorial](https://github.com/NOC-MSM/Belize_workshop/wiki/Part-4.-Building-a-Python-environment)!

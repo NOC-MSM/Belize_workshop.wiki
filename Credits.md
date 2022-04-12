@@ -1,4 +1,4 @@
-# Belize workshop wiki
+# Credits
 
 ### Based on the original Belize workshop wiki (branch: Belize_workshop_v1), built by:
 * [ocgabs](https://github.com/ocgabs)
