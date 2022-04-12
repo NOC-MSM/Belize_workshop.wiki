@@ -1,24 +1,24 @@
 # Introduction
-[**About this workshop...**](https://github.com/jsaulo/Belize_workshop_v2/wiki/About-this-workshop...) 
-	
-# Workshop	
- [1. Getting started with Docker](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-1.-Getting-started-with-Docker)
+[**About this workshop...**](About-this-workshop...)
 
- [2. NEMO and XIOS in a container](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-2.-NEMO-and-XIOS-in-a-container)
+# Workshop
+ [1. Getting started with Docker](Part-1.-Getting-started-with-Docker)
 
- [3. Running NEMO](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-3.-Running-NEMO)
+ [2. NEMO and XIOS in a container](Part-2.-NEMO-and-XIOS-in-a-container)
 
- [4. Building a Python environment](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-4.-Building-a-Python-environment)
+ [3. Running NEMO](Part-3.-Running-NEMO)
 
- [5. Visualizing NEMO output](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-5.-Visualizing-NEMO-output)
+ [4. Building a Python environment](Part-4.-Building-a-Python-environment)
 
- [6. Tracking Lagrangian particles with PARCELS](https://github.com/jsaulo/Belize_workshop_v2/wiki/Part-6.-Tracking-Lagrangian-particles-with-PARCELS)	
+ [5. Visualizing NEMO output](Part-5.-Visualizing-NEMO-output)
 
-# Additional info	
- [Where to continue/what to do now?](https://github.com/jsaulo/Belize_workshop_v2/wiki/Where-to-continue-now%3F)
+ [6. Tracking Lagrangian particles with PARCELS](Part-6.-Tracking-Lagrangian-particles-with-PARCELS)
 
- [Setting up NEMO](https://github.com/jsaulo/Belize_workshop_v2/wiki/Setting-up-NEMO)
+# Additional info
+ [Where to continue/what to do now?](Where-to-continue-now)
 
- [Known problems/fixes](https://github.com/jsaulo/Belize_workshop_v2/wiki/Known-problems-solutions)
-		
- [Credits](https://github.com/jsaulo/Belize_workshop_v2/wiki/Credits)
+ [Setting up NEMO](Setting-up-NEMO)
+
+ [Known problems/fixes](Known-problems-solutions)
+
+ [Credits](Credits)

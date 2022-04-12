@@ -1,6 +1,8 @@
-### Finally, let's track Lagrangian particles with the help of PARCELS! 
+# Part 6. Tracking Lagrangian particles with PARCELS
 
-### Never heard of PARCELS? Don't worry! In this section we will explain what PARCELS is and how to use it to visualize particles.
+### Finally, let's track Lagrangian particles with the help of PARCELS!
+
+### Never heard of PARCELS? Don't worry! In this section we will explain what PARCELS is and how to use it to track and visualize particles.
 
 ***
 
@@ -16,7 +18,7 @@ If you want to learn more about Miniconda, visit [this website](https://docs.con
 Miniconda is a necessary environment to run PARCELS according to its official documentation. Running on a different environment may cause problems during the installation or while running the program.
 
 ## What is PARCELS?
-The project "Probably A Really Computationally Efficient Lagrangian Simulator", or PARCELS for short, is a Python-developed code to create customisable particle tracking simulations, from outputs obtained of ocean circulation models. It is developed by OceanParcels, if you want to learn more about this project, visit their [official website](http://oceanparcels.org/index.html).
+The project "Probably A Really Computationally Efficient Lagrangian Simulator", or PARCELS for short, is a Python-developed code to create customisable particle tracking simulations, from outputs obtained from ocean circulation models. It is developed by OceanParcels, if you want to learn more about this project, visit their [official website](http://oceanparcels.org/index.html).
 
 ***
 
@@ -38,7 +40,7 @@ https://docs.conda.io/en/latest/miniconda.html
 
 * First, press Enter to proceed with the installation.
 * You will have to accept the terms of Miniconda. Keep pressing Enter until a prompt pops up and type "yes" in it.
-* A second prompt will appear. On this one, type "no" or just press Enter. 
+* A second prompt will appear. On this one, type "no" or just press Enter.
 * When a message of installation confirmed appears, go to the step 4.
 
 4. Activate conda:
@@ -83,7 +85,7 @@ Once you have completed A) or B) in the previous section, you are ready to run P
 
 `conda install pytest`
 
-* A prompt will appear, press yes and the download will start. 
+* A prompt will appear, press yes and the download will start.
 
 3. Go to your PARCELS_DEMO folder:
 
@@ -114,4 +116,4 @@ If you are having problems running the VisualizeParticles.py script, please refe
 
 ## Congratulations!
 
-## You have succesfully ran PARCELS, and completed this workshop.
+## You have successfully run PARCELS, and completed this workshop.
